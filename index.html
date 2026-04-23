@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 Lite Courses — Aprenda Blockchain do Zero</title>
+    <link rel="icon" href="https://cryptologos.cc/logos/solana-sol-logo.png" type="image/png">
+
+    <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ░░ NOISE OVERLAY ░░ -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- ░░ CURSOR GLOW ░░ -->
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- ░░ PROMO BANNER ░░ -->
+    <div class="promo-banner" role="banner">
+        <span class="banner-pulse"></span>
+        <span id="countdown">Carregando oferta...</span>
+    </div>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░SEÇÃO 1 — HERO░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <header class="hero" id="hero">
+
+        <!-- Mesh de fundo animado -->
+        <div class="hero-mesh" aria-hidden="true">
+            <div class="mesh-blob blob-1"></div>
+            <div class="mesh-blob blob-2"></div>
+            <div class="mesh-blob blob-3"></div>
+        </div>
+
+        <!-- Grid decorativo -->
+        <div class="hero-grid" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+            <!-- Coluna de texto: 2/3 da largura -->
+            <div class="hero-text reveal">
+                <div class="badge-row">
+                    <span class="badge badge--sol">Powered by Solana Foundation</span>
+                    <span class="badge badge--new">Turma 2026/1</span>
+                </div>
+                    <h1 class="hero-title">
+                        Prepare-se<br>
+                        <em>O futuro é</em><br>
+                        <span class="gradient-text">Agora!</span>
+                    </h1>
+                <p class="hero-sub">
+                    Do Bitcoin aos dApps — aprenda Web3 do zero com aulas práticas, comunidade ativa e certificado registrado on-chain.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#cta" class="btn btn--primary">
+                        <span>Quero Começar</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#modules" class="btn btn--ghost">Ver Módulos</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>4</strong><span>módulos</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat">
+                        <strong>100%</strong><span>online</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat">
+                        <strong>∞</strong><span>acesso vitalício</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna visual: 1/3 da largura -->
+            <div class="hero-visual reveal reveal--delay">
+                <div class="sol-orb" aria-hidden="true">
+                    <div class="orb-ring ring-1"></div>
+                    <div class="orb-ring ring-2"></div>
+                    <div class="orb-ring ring-3"></div>
+                    <div class="orb-core">
+                        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="sol-icon">
+                            <path d="M13 55.5h42.6c.6 0 1.1-.2 1.5-.6l9.4-9.4c.4-.4.6-.9.6-1.5s-.2-1.1-.6-1.5l-9.4-9.4c-.4-.4-.9-.6-1.5-.6H13c-.6 0-.9.4-.9 1v20c0 .6.3 1 .9 1z" fill="url(#solGrad1)"/>
+                            <path d="M67 26.5H24.4c-.6 0-1.1.2-1.5.6L13.5 36.5c-.4.4-.6.9-.6 1.5s.2 1.1.6 1.5l9.4 9.4c.4.4.9.6 1.5.6H67c.6 0 .9-.4.9-1v-20c0-.6-.3-1-.9-1z" fill="url(#solGrad2)" opacity=".7"/>
+                            <defs>
+                                <linearGradient id="solGrad1" x1="13" y1="40" x2="70" y2="40" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#14F195"/>
+                                    <stop offset="1" stop-color="#9945FF"/>
+                                </linearGradient>
+                                <linearGradient id="solGrad2" x1="13" y1="40" x2="70" y2="40" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#9945FF"/>
+                                    <stop offset="1" stop-color="#14F195"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <!-- Partículas flutuantes -->
+                    <div class="particle p1"></div>
+                    <div class="particle p2"></div>
+                    <div class="particle p3"></div>
+                    <div class="particle p4"></div>
+                    <div class="particle p5"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Linha divisória ondulada -->
+        <div class="hero-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,30 C240,60 480,0 720,30 C960,60 1200,0 1440,30 L1440,60 L0,60 Z" fill="#090c12"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+         SEÇÃO 2 — SOBRE O CURSO
+    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-label reveal">Por que escolher a Web3 Lite?</div>
+            <h2 class="section-title reveal">
+                Projetado por especilistas.<br>
+                <span class="gradient-text">Direcionado para o iniciante.</span>
+            </h2>
+            <p class="section-sub reveal">
+                Você entenderá como funciona uma "Blockchain", construirá suas primeiras aplicações descentralizadas e aprenderá a disponibilizá-las para o mundo.
+            </p>
+
+            <div class="feature-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Blockchain First</h3>
+                    <p>Entenda a estrutura desde o básico: blocos, hash, anonimato, consenso distribuído e imutabilidade.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Pratique</h3>
+                    <p>Escreva e implante seus próprios smart contracts. Faça deploy na rede e veja sua criação funcionando.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Acesso Vitalício</h3>
+                    <p>Acesso total à área do aluno mesmo que seu curso já tenha terminado, usufrua de um curso que evolue organicamente com atualização sem custos adicionais</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Certificado registrado e validado On-Chain</h3>
+                    <p>Seu certificado é verificável na blockchain. Prova permanente de conclusão.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+         SEÇÃO 3 — MÓDULOS
+    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section class="modules" id="modules">
+        <div class="container">
+            <div class="modules-header">
+                <div>
+                    <div class="section-label reveal">Currículo</div>
+                    <h2 class="section-title reveal">
+                        4 Módulos.<br>
+                        <span class="gradient-text">Uma jornada completa.</span>
+                    </h2>
+                </div>
+                <p class="section-sub reveal" style="max-width:380px">
+                    Cada módulo foi desenhado para ser concluído no seu rítmo, com video-aulas, apostilas, quizzes e exercícios práticos.
+                </p>
+            </div>
+
+            <div class="modules-list">
+                <div class="module-item reveal">
+                    <div class="module-number">01</div>
+                    <div class="module-body">
+                        <h3>Introdução à Blockchain</h3>
+                        <p>O que é blockchain, como funciona a cadeia de blocos, proof-of-work vs proof-of-stake, wallets e transações.</p>
+                    </div>
+                    <div class="module-tag">Fundamentos</div>
+                </div>
+                <div class="module-item reveal">
+                    <div class="module-number">02</div>
+                    <div class="module-body">
+                        <h3>Bitcoin e Criptomoedas</h3>
+                        <p>História, mineração, halvings, altcoins, exchanges centralizadas vs descentralizadas e DeFi básico.</p>
+                    </div>
+                    <div class="module-tag">Cripto</div>
+                </div>
+                <div class="module-item reveal">
+                    <div class="module-number">03</div>
+                    <div class="module-body">
+                        <h3>Smart Contracts com Solidity</h3>
+                        <p>Linguagem Solidity, estruturas ERC-20 e ERC-721, deploy na testnet Ethereum e boas práticas de segurança.</p>
+                    </div>
+                    <div class="module-tag">Dev</div>
+                </div>
+                <div class="module-item reveal">
+                    <div class="module-number">04</div>
+                    <div class="module-body">
+                        <h3>Web3.js + Ganache</h3>
+                        <p>Conecte o front-end à blockchain. Leia estados, envie transações e monte sua primeira dApp completa.</p>
+                    </div>
+                    <div class="module-tag">dApp</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+         SEÇÃO 4 — CTA + E-BOOK (regra de terços)
+    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section class="cta-section" id="cta">
+
+        <!-- Fundo mesh da seção CTA -->
+        <div class="cta-mesh" aria-hidden="true">
+            <div class="cta-blob cb1"></div>
+            <div class="cta-blob cb2"></div>
+        </div>
+
+        <div class="container cta-grid">
+
+            <!-- 1/3 — Imagem do e-book (coluna esquerda) -->
+            <div class="ebook-col reveal">
+                <div class="ebook-frame">
+                    <div class="ebook-glow" aria-hidden="true"></div>
+                    <img src="capa.jpg" alt="E-book gratuito Web3 Lite — capa" class="ebook-img" loading="lazy">
+                    <div class="ebook-badge">GRÁTIS</div>
+                </div>
+            </div>
+
+            <!-- 2/3 — Texto + CTAs (coluna direita) -->
+            <div class="cta-col reveal reveal--delay">
+                <div class="section-label">Oferta Exclusiva</div>
+                <h2 class="cta-title">
+                    Comece hoje com<br>
+                    <span class="gradient-text">zero investimento</span>
+                </h2>
+                <p class="cta-desc">
+                    Baixe agora o e-book introdutório gratuito e descubra por que a Web3 é a maior revolução tecnológica desde a internet. Depois, garanta sua vaga no curso completo com desconto de lançamento.
+                </p>
+
+                <ul class="cta-checklist">
+                    <li><span class="check-icon">✦</span> Download imediato, sem cadastro</li>
+                    <li><span class="check-icon">✦</span> 30+ páginas sobre Blockchain, DeFi e NFTs</li>
+                    <li><span class="check-icon">✦</span> Glossário completo de termos Web3</li>
+                </ul>
+
+                <div class="cta-buttons">
+                    <button type="button" id="downloadEbookBtn" class="btn btn--primary btn--large">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 15l-5-5h3V4h4v6h3l-5 5z" fill="currentColor"/><path d="M5 18h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        <span>Baixar E-book Grátis</span>
+                    </button>
+                    <a href="#" class="btn btn--accent btn--large">
+                        <span>Quero o Curso Completo</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+
+                <p class="cta-note">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Pagamento 100% seguro · Satisfação garantida · Acesso imediato
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ░░ FOOTER ░░ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">W3L</span>
+                <span class="footer-tagline">Web3 Lite Courses</span>
+            </div>
+            <p class="footer-text">© 2026 Web3 Lite Courses · Todos os direitos reservados.</p>
+            <p class="footer-text footer-ipfs">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 2a14.5 14.5 0 010 20M12 2a14.5 14.5 0 000 20M2 12h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                Migrando para IPFS · Descentralização em progresso
+            </p>
+        </div>
+    </footer>
+
+    <!-- ░░ TOAST ░░ -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="crono.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
